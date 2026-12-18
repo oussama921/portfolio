@@ -7,7 +7,7 @@ export const profile: Profile = {
   location: "Lisbon, Portugal",
   yearsOfExperience: 6,
   summary:
-    "I'm a Full Stack Software Engineer based in Lisbon, Portugal, with a solid foundation in both technology and business applications. I hold a Bachelor's degree in IT Applied to Management from ISG Tunis and an Engineering degree from SESAME University. Driven by a passion for creating innovative solutions, I'm always eager to tackle new challenges and contribute to impactful projects.",
+    "I'm a Full Stack Engineer with 6 years of experience building and modernizing web applications across Portugal, Iceland and Tunisia. I specialize in Angular and Java/Spring Boot, and have recently led upgrades to Angular 21, Java 21 and Spring Boot 4, alongside CI/CD with GitLab, Docker and Kubernetes. I work in an AI-first way, using Claude agents and MCP servers to deliver faster and with higher quality. Beyond client work, I founded and built Tanitflow, a multi-tenant invoicing SaaS, from design to production, and earlier set up and led a small development team that delivered an ERP and a CRM.",
   contact: {
     email: "bedouioussama@gmail.com",
     phone: "+351 920 665 830",
@@ -17,27 +17,32 @@ export const profile: Profile = {
     {
       title: "Frontend Engineering",
       description:
-        "Angular applications from first component to production: complex forms, map-driven interfaces and pixel-faithful UIs built from designer handoffs in HTML5 and SCSS.",
+        "Angular applications from first component to production, up to Angular 21: complex forms, map-driven interfaces and pixel-faithful UIs built from designer handoffs in HTML5 and SCSS.",
     },
     {
       title: "Backend & APIs",
       description:
-        "Spring Boot 3 and Java 17 services exposing REST and SOAP APIs, secured with Keycloak and backed by PostgreSQL, MySQL or Oracle.",
+        "Java 21 and Spring Boot 4 services exposing REST and SOAP APIs, secured with Keycloak and backed by PostgreSQL, MySQL or Oracle.",
+    },
+    {
+      title: "Platform Modernization",
+      description:
+        "Upgrades of live platforms, from Angular 13/19 to 21 and from Java 17 / Spring Boot 3 to Java 21 / Spring Boot 4, handling breaking changes, dependency updates and regression testing.",
+    },
+    {
+      title: "AI-first Delivery",
+      description:
+        "Claude agents and MCP servers built into the workflow to speed up coding, code reviews, migrations and debugging, connected to internal systems and documentation.",
     },
     {
       title: "SaaS from Scratch",
       description:
-        "Multi-tenant products taken through modeling, design and development to a working release, like the invoicing platform I'm building at Tanitflow.",
+        "Multi-tenant products taken through modeling, design and development to production, like Tanitflow, the invoicing SaaS I founded and built.",
     },
     {
-      title: "DevOps & Delivery",
+      title: "DevOps & Batch",
       description:
-        "GitLab CI pipelines, Docker and Kubernetes deployments on AKS and AWS, with SonarQube quality gates and Jest and JUnit test suites.",
-    },
-    {
-      title: "Batch & Integration",
-      description:
-        "Scheduled Spring Batch jobs orchestrated with Control-M, RabbitMQ messaging and cross-system integration across microservice architectures.",
+        "GitLab CI pipelines, Docker and Kubernetes deployments on AKS and AWS with SonarQube quality gates, plus scheduled Spring Batch jobs orchestrated with Control-M.",
     },
   ],
   focus: [
@@ -57,44 +62,30 @@ export const profile: Profile = {
       start: "2025-01",
       end: null,
       highlights: [
-        "Contributed simultaneously to multiple projects, handling end-to-end feature development, bug fixing, and cross-system integration.",
-        "Developed new modules and resolved functional and UI defects across frontend and backend using Angular 13/19, Spring Boot 3, and Java 17.",
-        "Built and maintained CI/CD pipelines with GitLab CI, Docker, and Kubernetes, streamlining deployments across environments.",
-        "Worked in Agile/Scrum with Jira: sprint planning, backlog grooming, and iterative delivery.",
-        "Designed and maintained scheduled batch jobs with Spring Batch, orchestrated by Control-M for reliable automated execution.",
+        "Contributed to multiple projects at the same time, owning end-to-end feature development, bug fixing and cross-system integration.",
+        "Took part in a major platform modernization, upgrading the frontend from Angular 13/19 to Angular 21 and the backend from Java 17 / Spring Boot 3 to Java 21 / Spring Boot 4, handling breaking changes, dependency updates and regression testing.",
+        "Adopted an AI-first development workflow, using Claude agents and MCP servers to speed up coding, code reviews, migrations and debugging, and to connect AI tooling to internal systems and documentation.",
+        "Developed new modules and resolved functional and UI defects across frontend and backend.",
+        "Built and maintained CI/CD pipelines with GitLab CI, Docker and Kubernetes, streamlining deployments across environments.",
+        "Designed and maintained scheduled batch jobs with Spring Batch, orchestrated through Control-M for reliable automated execution.",
+        "Worked in an Agile/Scrum setup with Jira, taking part in sprint planning, backlog grooming and iterative delivery.",
       ],
       stack: [
+        "Angular 21",
         "Angular 19",
-        "Angular 13",
-        "Spring Boot 3",
-        "Java 17",
+        "Java 21",
+        "Spring Boot 4",
         "Spring Batch",
         "Control-M",
-        "AWS",
-        "Kubernetes",
+        "Claude agents",
+        "MCP",
+        "GitLab CI",
         "Docker",
-        "GitLab",
-        "Jest",
-        "JUnit",
-      ],
-    },
-    {
-      role: "CEO & Independent Full Stack Engineer",
-      company: "Tanitflow",
-      location: "Tunisia",
-      start: "2024-08",
-      end: null,
-      highlights: [
-        "Building a multi-tenant invoicing SaaS from scratch with Angular on the frontend and Spring Boot 3 with MySQL on the backend.",
-        "Owned every phase of the product: domain modeling, design, and development through to a working release.",
-      ],
-      stack: [
-        "Angular 14",
-        "Spring Boot 3",
-        "MySQL",
-        "GitHub",
+        "Kubernetes",
+        "AWS",
         "REST",
-        "Kanban",
+        "Jira",
+        "Scrum",
       ],
     },
     {
@@ -102,13 +93,25 @@ export const profile: Profile = {
       company: "Teachica",
       location: "Tunisia",
       start: "2024-08",
-      end: null,
+      end: "2024-12",
       highlights: [
-        "Developed the Angular frontend of a teaching platform.",
-        "Implemented designs from a professional designer in HTML5 and SCSS, improving the UI and user experience.",
-        "Used GitHub for version control and CI/CD, following Kanban with Trello for timely delivery.",
+        "Developed the frontend of a teaching platform with Angular.",
+        "Implemented designs provided by the team's professional designer in HTML5 and SCSS, improving the user interface and experience.",
+        "Used GitHub for version control and CI/CD, and managed tasks in Trello following the Kanban methodology.",
       ],
-      stack: ["Angular 14", "SCSS", "GitHub", "REST", "Kanban", "Trello"],
+      stack: ["Angular 14", "GitHub", "REST", "Kanban", "Trello"],
+    },
+    {
+      role: "CEO & Independent Full Stack Engineer",
+      company: "Tanitflow",
+      location: "Tunisia",
+      start: "2023-11",
+      end: "2024-12",
+      highlights: [
+        "Developed an invoicing platform using Angular 14 for the frontend and Spring Boot 3 with MySQL for the backend.",
+        "Built the multi-tenant SaaS from scratch, through modeling, design and development, to a final working product.",
+      ],
+      stack: ["Angular 14", "Spring Boot 3", "GitHub", "REST", "Kanban", "Trello"],
     },
     {
       role: "Front End Angular Engineer",
@@ -117,18 +120,11 @@ export const profile: Profile = {
       start: "2022-02",
       end: "2024-07",
       highlights: [
-        "Co-developed a CMS, starting on Angular 13 and upgrading through Angular 17.",
-        "Built advanced map features with the Google Maps JavaScript API v3 and Angular Material.",
-        "Implemented designer-provided HTML5/SCSS designs; worked in Scrum with Jira, then Kanban with Trello, on GitLab.",
+        "Developed a CMS with another developer, starting with Angular 13 and upgrading to Angular 16, using advanced features of the Google Maps JavaScript API 3 and libraries such as Angular Material.",
+        "Implemented designs provided by the team's professional designer in HTML5 and SCSS.",
+        "Used GitLab for CI/CD and Agile methodologies: Scrum with Jira at first, then Kanban with Trello.",
       ],
-      stack: [
-        "Angular 17",
-        "Google Maps API",
-        "Angular Material",
-        "GitLab",
-        "Scrum",
-        "Jira",
-      ],
+      stack: ["Angular 16", "REST", "GitLab", "Scrum", "Kanban", "Jira", "Trello"],
     },
     {
       role: "Full Stack JS Developer",
@@ -137,11 +133,11 @@ export const profile: Profile = {
       start: "2020-01",
       end: "2022-01",
       highlights: [
-        "First developer at a company moving into software, building an ERP for a client in Qatar on the MEAN stack (Angular, Node.js, Express.js, MySQL).",
-        "Hired two developers and led the build of an internal CRM for a second client to track project statuses and staff approvals.",
-        "Ran delivery with Scrum in Jira, later Kanban in Trello, with GitHub for version control and CI/CD.",
+        "Joined as the first developer of a company moving into software development, and built an ERP for its first client, based in Qatar, with Angular 7, Node.js, Express.js and MySQL.",
+        "Hired two other developers to work with a second client on the same stack, building an internal CRM to track project statuses and staff confirmations.",
+        "Used GitHub for CI/CD and Agile methodologies: Scrum with Jira at first, then Kanban with Trello.",
       ],
-      stack: ["Angular 7", "Node.js", "Express.js", "MySQL", "GitHub", "Scrum"],
+      stack: ["Angular 7", "Node.js", "GitHub", "Scrum", "Kanban", "REST", "Jira", "Trello"],
     },
   ],
   education: [
@@ -161,25 +157,27 @@ export const profile: Profile = {
   skills: [
     {
       category: "Frontend",
-      skills: ["Angular 19", "JavaScript", "HTML5", "SCSS", "Three.js"],
+      skills: ["Angular (up to 21)", "JavaScript", "HTML5", "SCSS", "Three.js"],
     },
     {
       category: "Backend",
       skills: [
-        "Java",
-        "Spring Boot 3",
+        "Java (up to 21)",
+        "Spring Boot 3 & 4",
+        "Spring Batch",
         "Node.js",
         "Express.js",
         "Nest.js",
         "PHP",
-        "Microservices",
-        "RabbitMQ",
-        "Keycloak",
       ],
     },
     {
-      category: "APIs & Data",
-      skills: ["REST", "SOAP", "XML", "PostgreSQL", "MySQL", "Oracle DB"],
+      category: "Architecture & Integration",
+      skills: ["Microservices", "REST", "SOAP", "XML", "RabbitMQ", "Keycloak"],
+    },
+    {
+      category: "Databases",
+      skills: ["MySQL", "PostgreSQL", "Oracle DB"],
     },
     {
       category: "DevOps & Cloud",
@@ -189,16 +187,17 @@ export const profile: Profile = {
         "Kubernetes",
         "AKS",
         "AWS",
+        "Control-M",
         "SonarQube",
       ],
     },
     {
-      category: "Testing",
-      skills: ["Jest", "JUnit"],
+      category: "AI Tooling & Methods",
+      skills: ["Claude agents", "MCP servers", "Scrum", "Kanban", "Jira", "Trello"],
     },
   ],
   languages: [
-    { name: "Arabic", level: "C2" },
+    { name: "Arabic", level: "Native" },
     { name: "English", level: "C2" },
     { name: "French", level: "C2" },
   ],

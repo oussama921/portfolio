@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/reveal";
 import { formatMonth } from "@/lib/format";
 import type { Education, Experience as ExperienceItem } from "@/lib/types";
 
@@ -114,7 +115,7 @@ function SectionTitle({
   label: string;
 }) {
   return (
-    <div className="mb-14 flex flex-wrap items-end justify-between gap-6">
+    <Reveal className="mb-14 flex flex-wrap items-end justify-between gap-6">
       <h2 className="font-display text-[clamp(2.75rem,13vw,6rem)] leading-none font-extrabold tracking-[-0.04em] 2xl:text-[7rem]">
         {title}
         <sup className="ml-1 align-super font-sans text-lg font-normal tracking-normal text-accent sm:text-2xl">
@@ -127,6 +128,6 @@ function SectionTitle({
         </span>
         {label}
       </p>
-    </div>
+    </Reveal>
   );
 }

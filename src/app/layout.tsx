@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo, Geist, Geist_Mono } from "next/font/google";
+import { Cursor } from "@/components/cursor";
+import { SmoothScroll } from "@/components/smooth-scroll";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -33,6 +35,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       {/* Browser extensions (e.g. ColorZilla) inject attributes on <body> before hydration */}
       <body className="min-h-full flex flex-col font-sans" suppressHydrationWarning>
+        {/* Without JS nothing would ever reveal, so show it all */}
+        <noscript>
+          <style>{"[data-reveal]{opacity:1!important;transform:none!important}"}</style>
+        </noscript>
+        <SmoothScroll />
+        <Cursor />
         {children}
       </body>
     </html>

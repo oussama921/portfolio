@@ -1,11 +1,14 @@
+import { Reveal } from "@/components/reveal";
+import { ContactOrb } from "@/components/three/scenes";
 import type { Profile } from "@/lib/types";
 
 export function Contact({ profile }: { profile: Profile }) {
   const { contact } = profile;
 
   return (
-    <section id="contact" className="bg-ink text-white">
-      <div className="page-x pt-24 sm:pt-32">
+    <section id="contact" className="relative overflow-hidden bg-ink text-white">
+      <ContactOrb />
+      <div className="page-x relative pt-24 sm:pt-32">
         <p className="eyebrow flex items-center gap-3 text-white/70">
           <span aria-hidden className="text-lg text-accent">
             ✱
@@ -13,11 +16,13 @@ export function Contact({ profile }: { profile: Profile }) {
           Available for new opportunities
         </p>
 
-        <h2 className="mt-10 font-display text-[clamp(2.75rem,12.5vw,10.5rem)] leading-[0.9] font-extrabold tracking-[-0.045em]">
-          Let&apos;s build
-          <br />
-          something <span className="text-accent">great</span>
-        </h2>
+        <Reveal>
+          <h2 className="mt-10 font-display text-[clamp(2.75rem,12.5vw,10.5rem)] leading-[0.9] font-extrabold tracking-[-0.045em]">
+            Let&apos;s build
+            <br />
+            something <span className="text-accent">great</span>
+          </h2>
+        </Reveal>
 
         <div className="mt-20 flex flex-col gap-12 pb-24 lg:flex-row lg:items-end lg:justify-between sm:pb-32">
           <p className="max-w-md text-xl leading-relaxed text-white/60">
@@ -42,7 +47,7 @@ export function Contact({ profile }: { profile: Profile }) {
         </div>
       </div>
 
-      <footer className="border-t border-white/10">
+      <footer className="relative border-t border-white/10">
         <div className="eyebrow page-x flex flex-col gap-4 py-8 text-white/60 sm:flex-row sm:justify-between">
           <span>Built by {profile.name}</span>
           <div className="flex gap-8">

@@ -1,12 +1,14 @@
 import Image from "next/image";
 import portrait from "@/assets/oussama.jpg";
+import { Reveal } from "@/components/reveal";
+import { HeroPortrait } from "@/components/three/scenes";
 import type { Profile } from "@/lib/types";
 
 export function Hero({ profile }: { profile: Profile }) {
   const stats = [
     { value: `${profile.yearsOfExperience}+`, label: "Years shipping software" },
     { value: String(profile.experience.length), label: "Teams & products" },
-    { value: String(profile.languages.length), label: "Languages at C2" },
+    { value: String(profile.languages.length), label: "Languages spoken" },
   ];
 
   return (
@@ -15,21 +17,25 @@ export function Hero({ profile }: { profile: Profile }) {
         id="top"
         className="relative h-svh min-h-[560px] overflow-hidden bg-black text-white"
       >
-        {/* Portrait fades into the black background at its edges */}
-        <div className="absolute inset-y-0 left-1/2 aspect-square h-full -translate-x-1/2 [mask-image:radial-gradient(closest-side,black_55%,transparent)]">
-          <div className="size-full animate-portrait-in">
-            <div className="relative size-full animate-float">
-              <Image
-                src={portrait}
-                alt={profile.name}
-                fill
-                priority
-                sizes="100vh"
-                className="object-cover"
-              />
+        {/* The photo shows first (and stays without WebGL); the 3D point cloud
+            built from it then takes over and follows the pointer */}
+        <HeroPortrait src={portrait.src}>
+          {/* Portrait fades into the black background at its edges */}
+          <div className="absolute inset-y-0 left-1/2 aspect-square h-full -translate-x-1/2 [mask-image:radial-gradient(closest-side,black_55%,transparent)]">
+            <div className="size-full animate-portrait-in">
+              <div className="relative size-full animate-float">
+                <Image
+                  src={portrait}
+                  alt={profile.name}
+                  fill
+                  priority
+                  sizes="100vh"
+                  className="object-cover"
+                />
+              </div>
             </div>
           </div>
-        </div>
+        </HeroPortrait>
 
         {/* Name marquee running across the portrait; the difference blend shows the photo in negative through the letters */}
         <div
@@ -88,12 +94,14 @@ export function Hero({ profile }: { profile: Profile }) {
           About
         </p>
         <div className="mt-10 grid gap-12 lg:grid-cols-[1.5fr_1fr] lg:gap-24">
-          <p className="font-display text-4xl leading-[1.05] font-bold tracking-[-0.03em] sm:text-6xl">
-            I build web products end to end, from{" "}
-            <span className="whitespace-nowrap text-accent">Spring Boot</span> to{" "}
-            <span className="text-accent">Angular</span>.
-          </p>
-          <div>
+          <Reveal>
+            <p className="font-display text-4xl leading-[1.05] font-bold tracking-[-0.03em] sm:text-6xl">
+              I build web products end to end, from{" "}
+              <span className="whitespace-nowrap text-accent">Spring Boot</span> to{" "}
+              <span className="text-accent">Angular</span>.
+            </p>
+          </Reveal>
+          <Reveal delay={150}>
             <p className="text-lg leading-relaxed text-muted">{profile.summary}</p>
             <div className="mt-10 flex flex-wrap gap-3">
               <a
@@ -111,13 +119,14 @@ export function Hero({ profile }: { profile: Profile }) {
                 LinkedIn <span aria-hidden className="text-accent">↗</span>
               </a>
             </div>
-          </div>
+          </Reveal>
         </div>
 
         <dl className="mt-24 grid grid-cols-3 border-t border-line">
-          {stats.map((stat) => (
-            <div
+          {stats.map((stat, i) => (
+            <Reveal
               key={stat.label}
+              delay={i * 120}
               className="border-line pt-8 pr-4 not-first:border-l not-first:pl-4 sm:not-first:pl-8"
             >
               <dt className="sr-only">{stat.label}</dt>
@@ -125,7 +134,7 @@ export function Hero({ profile }: { profile: Profile }) {
                 {stat.value}
               </dd>
               <dd className="eyebrow mt-3 text-[0.62rem] text-muted">{stat.label}</dd>
-            </div>
+            </Reveal>
           ))}
         </dl>
       </section>
